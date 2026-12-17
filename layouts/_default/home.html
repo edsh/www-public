@@ -74,7 +74,7 @@
 </style><style>.legal { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; column-gap: 1.5rem; row-gap: 0; }
 .legal a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: #e7c49b; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 0.2em; }
 .legal a:focus-visible { outline: 2px solid #e7c49b; outline-offset: 2px; }
-</style><style>.location__grid{display:block}.arrival-actions{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap}.club-social{display:flex;gap:12px}.club-social svg{width:36px;height:36px}@media(max-width:767px){.club-social a[href]{width:56px;height:56px}.club-social svg{width:42px;height:42px}}
+</style><style>.location__grid{display:block}.arrival-actions{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap}.map-links{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:540px){.map-links{width:100%}.map-links .btn{padding-inline:10px}}.club-social{display:flex;gap:12px}.club-social svg{width:36px;height:36px}@media(max-width:767px){.club-social a[href]{width:56px;height:56px}.club-social svg{width:42px;height:42px}}
 .club-social a{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;box-sizing:border-box;color:#e7c49b;border-radius:50%}
 .club-social a:hover{color:#fff}
 .club-social a:focus-visible{outline:3px solid #ffdb9b;outline-offset:3px}
@@ -131,11 +131,8 @@ SONNWEND<wbr>FEIER
 </p>
 <div class="hero__ctas">
 <a
-href="https://www.google.com/maps/dir/?api=1&destination=Oberwiese+1,71522+Backnang"
+href="#anfahrt"
 class="btn btn--primary"
-target="_blank"
-rel="noopener noreferrer"
-aria-label="Route planen – Google Maps öffnet in einem neuen Tab"
 >
 <svg class="btn__icon" width="17" height="17" viewBox="0 0 24 24" fill="none"
 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
@@ -143,7 +140,7 @@ aria-hidden="true" focusable="false">
 <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
 <circle cx="12" cy="10" r="3"/>
 </svg>
-Route planen
+Anfahrt
 </a>
 <a
 href="#programm"
@@ -299,7 +296,7 @@ section.addEventListener('keydown',()=>show(selected))
 <h2 id="galerie-title" class="section__title reveal">FEUER &amp; FEIERN</h2>
 </div>
 <ul class="photos" aria-label="Rückblick auf frühere Sonnwendfeiern"><li class="a"><img src="/assets/events/sonnwendfeier-2026/a-1536.webp" srcset="/assets/events/sonnwendfeier-2026/a-480.webp 480w, /assets/events/sonnwendfeier-2026/a-920.webp 920w, /assets/events/sonnwendfeier-2026/a-1536.webp 1536w" sizes="(max-width:699px) 48vw, (min-width:1350px) 465px, 36vw" loading="lazy" decoding="async" width="1536" height="864" alt="Besucher am Feuer in der Dämmerung"></li><li class="team"><img src="/assets/events/sonnwendfeier-2026/team-864.webp" srcset="/assets/events/sonnwendfeier-2026/team-480.webp 480w, /assets/events/sonnwendfeier-2026/team-864.webp 864w" sizes="(max-width:699px) 48vw, (min-width:1350px) 465px, 36vw" loading="lazy" decoding="async" width="864" height="1536" alt="Das Vereinsteam beim Aufbau auf den Holzpaletten"></li><li class="b"><video muted playsinline webkit-playsinline preload="none" data-poster="/assets/events/sonnwendfeier-2026/himmel.webp" data-src="/assets/events/sonnwendfeier-2026/himmel.mp4" aria-hidden="true"></video><img class="frame-cover" alt="" aria-hidden="true" src="/assets/events/sonnwendfeier-2026/himmel.webp" loading="lazy"><span class="sr-only">Funken und violetter Rauch über der Festwiese</span></li><li class="c glow"><img src="/assets/events/sonnwendfeier-2026/c-864.webp" srcset="/assets/events/sonnwendfeier-2026/c-480.webp 480w, /assets/events/sonnwendfeier-2026/c-864.webp 864w" sizes="(max-width:699px) 48vw, (min-width:1350px) 465px, 36vw" loading="lazy" decoding="async" width="864" height="1536" alt="Glühendes Holz auf der Wiese"></li><li class="d"><video muted playsinline webkit-playsinline preload="none" data-poster="/assets/events/sonnwendfeier-2026/zelt.webp" data-src="/assets/events/sonnwendfeier-2026/zelt.mp4" aria-hidden="true"></video><img class="frame-cover" alt="" aria-hidden="true" src="/assets/events/sonnwendfeier-2026/zelt.webp" loading="lazy"><span class="sr-only">Gäste vor dem hellen Feuer am Flugplatz</span></li><li class="fire glow"><video muted playsinline webkit-playsinline preload="none" data-poster="/assets/events/sonnwendfeier-2026/wiese.webp" data-src="/assets/events/sonnwendfeier-2026/wiese.mp4" aria-hidden="true"></video><img class="frame-cover" alt="" aria-hidden="true" src="/assets/events/sonnwendfeier-2026/wiese.webp" loading="lazy"><span class="sr-only">Sonnwendfeuer unter dem blauen Abendhimmel</span></li></ul></section>
-<section class="section" aria-labelledby="location-title">
+<section id="anfahrt" class="section" aria-labelledby="location-title">
 <div class="wrap">
 <div class="location__grid">
 <div>
@@ -315,12 +312,13 @@ Oberwiese 1<br>
 <span id="js-location-time">ab 16 Uhr</span>
 </address>
 <div class="arrival-actions">
+<div class="map-links reveal">
 <a
-href="https://www.google.com/maps/dir/?api=1&destination=Oberwiese+1,71522+Backnang"
-class="btn btn--primary reveal"
+href="https://www.google.com/maps/search/?api=1&amp;query=Flugplatz+Backnang-Heiningen%2C+Oberwiese+1%2C+71522+Backnang"
+class="btn btn--primary"
 target="_blank"
 rel="noopener noreferrer"
-aria-label="Route planen – Google Maps öffnet in einem neuen Tab"
+aria-label="Flugplatz in Google Maps zeigen (neuer Tab)"
 >
 <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
@@ -328,8 +326,24 @@ aria-hidden="true" focusable="false">
 <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
 <circle cx="12" cy="10" r="3"/>
 </svg>
-Route planen
+Google Maps
 </a>
+<a
+href="https://maps.apple.com/?q=Flugplatz+Backnang-Heiningen&amp;ll=48.919724,9.455278"
+class="btn btn--primary"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Flugplatz in Apple Karten zeigen (neuer Tab)"
+>
+<svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+aria-hidden="true" focusable="false">
+<path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+<circle cx="12" cy="10" r="3"/>
+</svg>
+Apple Karten
+</a>
+</div>
 <nav class="club-social" aria-label="Vereinsprofile">
 <a href="https://www.instagram.com/edsh.de/" target="_blank" rel="noopener noreferrer" aria-label="LSV Backnang-Heiningen auf Instagram (neuer Tab)">
 <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
