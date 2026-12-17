@@ -13,8 +13,8 @@ To see how to get involved, check the [`CONTRIBUTING.md`](CONTRIBUTING.md).
     linkTitle: "Start"
     layout: home-normal
     menu:
-    "main":
-    weight: "10"
+      "main":
+        weight: "10"
     ---
     ```
 3. copy the current home "original" home page:
