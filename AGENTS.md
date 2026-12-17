@@ -85,9 +85,12 @@ Der Vorrat, von oben nach unten:
   (`events/2024-Winterbar.jpeg`) und der Sonnwendfeier-Flyer
   (`sonnwendfeier-flyer.jpg`, Hochformat). Der Flyer trägt keine Jahreszahl und
   passt so jedes Jahr; das Winterbar-Plakat nennt Termine von 2024.
-* **Slides im Carousel:** Landebar-Saison (Ostern bis Herbst), Himmelfahrt-Grillen
-  (Datum im Text anpassen), „Landebar im Winterurlaub“, Corona-Schließung,
-  Duo Discus XL, Flugbetrieb, Flugplatz.
+* **Slides im Carousel:** WinterBar und Sonnwendfeier 2026 („Landebar im
+  Winterschlaf“, `events/2026-Winterbar-Teaser.jpg`, dazu das Plakat
+  `events/2026-Winterbar-Hochformat.jpg` für `data-vollbild`; beide Bilder
+  nennen die Termine von 2026), Landebar-Saison (Ostern bis Herbst),
+  Himmelfahrt-Grillen (Datum im Text anpassen), „Landebar im Winterurlaub“,
+  Corona-Schließung, Duo Discus XL, Flugbetrieb, Flugplatz.
 * **Popups am Ende:** „Oldtimer trifft Flugplatz“ und Sonnwendfeier, beide über
   featherlight. Das Skript dafür kam von `cdn.rawgit.com`; den Dienst gibt es
   nicht mehr, und ein fremder Server widerspräche ohnehin dem, was oben zu
